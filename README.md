@@ -22,26 +22,23 @@ A lightweight, native macOS menu bar app for live cricket scores.
 
 ## Installation (Homebrew)
 
-Crease is available via [`ConfusedG33K/homebrew-tap`](https://github.com/ConfusedG33K/homebrew-tap).
-
-Because Crease is ad-hoc signed (not notarized with a paid Apple Developer ID), pass `--no-quarantine` so macOS Gatekeeper lets it open cleanly:
+Crease is available via [`ConfusedG33K/homebrew-tap`](https://github.com/ConfusedG33K/homebrew-tap):
 
 ```bash
-brew install --cask --no-quarantine ConfusedG33K/tap/crease
+brew install --cask ConfusedG33K/tap/crease
 ```
 
 Or tap first:
 
 ```bash
 brew tap ConfusedG33K/tap
-brew install --cask --no-quarantine crease
+brew install --cask crease
 ```
 
-If you downloaded `Crease-1.0.0.dmg` manually from [Releases](https://github.com/ConfusedG33K/Crease/releases) and macOS warns that it cannot verify the developer, run:
-
-```bash
-xattr -cr /Applications/Crease.app
-```
+> **First Launch (Gatekeeper):** Because Crease is ad-hoc signed rather than notarized with a paid Apple Developer ID, macOS will block the first launch. After installing (or dragging `Crease.app` from `Crease-1.0.0.dmg` in [Releases](https://github.com/ConfusedG33K/Crease/releases)), allow it once via **System Settings → Privacy & Security → Open Anyway**, or run:
+> ```bash
+> xattr -cr /Applications/Crease.app
+> ```
 
 ### Requirements
 
